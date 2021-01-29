@@ -41,7 +41,7 @@
 ### Tech Stack
 
 **Database**
-- PSQL vs NOSQL
+- mySQL
 
 **Client & Server**
 - React
@@ -58,7 +58,7 @@
 - Terminal Emulator
 
 **Deployment**
-- Heroku vs. Firebase (db dependent)
+- Heroku
 
 ---
 
