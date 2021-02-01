@@ -17,6 +17,7 @@ Each new document will get its own Docker container that lives on the main serve
   - Install, add to your API routes to protect.
 2. Host has message queuing service (async jobs)
   - His version: The POST request is "dumped into an SQS message queue"
+  - Heroku equivalent: [Background jobs](https://devcenter.heroku.com/articles/background-jobs-queueing)
 3. In a VM, the launcher picks a message and spawns a Docker container
   - Launcher needs access to database, server, file system. All attackable! Should not touch the code. The code should not run in this context.
   - Launcher listens to SQS to pick up a new message.
