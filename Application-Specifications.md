@@ -56,7 +56,6 @@
 
 **Sandbox**
 - Docker
-- Terminal Emulator
 
 **Deployment**
 - Heroku
