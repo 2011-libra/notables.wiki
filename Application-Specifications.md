@@ -23,6 +23,8 @@
 - Each Guest will have a unique session key, that they can share with collaborators
 - Collaborators can simultaneously edit
 - Application can handle multiple sessions without collision
+- Security on the server
+- Deploy to Heroku and set up Travis Cl
 
 
 
@@ -42,12 +44,11 @@
 ### Tech Stack
 
 **Database**
-- mySQL
+- MySQL (Sequelize)
 
 **Client & Server**
 - React
 - Redux
-- React-Quill (editor / toolbar module)
 - Socket.io
 - Express
 
@@ -55,10 +56,11 @@
 - showdownjs vs markdown-it
 
 **Sandbox**
-- Docker
+- Docker (DockerODE)
 
 **Deployment**
 - Heroku
+- Travis Cl
 
 ---
 
