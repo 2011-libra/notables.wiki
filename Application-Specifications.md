@@ -9,6 +9,7 @@
 ### Guest
 - Guest can create note/document
 - Guest can save/export to local machine in raw markdown format
+- Guest can upload the markdown and continue where they left off
 - Guest can add code snippets
 - Guest can view the note/document rendered
 - Guest can paste raw markdown / regular text, and will render normally
@@ -22,7 +23,7 @@
 - Each Guest will have a unique session key, that they can share with collaborators
 - Collaborators can simultaneously edit
 - Application can handle multiple sessions without collision
-- Guest can upload the markdown and continue where they left off
+
 
 
 </details>
