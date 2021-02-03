@@ -1,3 +1,9 @@
+## Wireframe
+[[img/libra-wireframe.jpg]]
+
+## Database schema
+[[img/libra-schema.jpg]]
+
 ## Tier 1 (MVP):
 <details>
 
